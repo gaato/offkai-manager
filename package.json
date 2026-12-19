@@ -40,7 +40,7 @@
     "drizzle-orm": "^0.45",
     "pino": "^10.1.0",
     "stripe": "^23.0.0",
-    "sveltekit-superforms": "^2.28.1",
+    "sveltekit-superforms": "^3.0.0",
     "zod": "^4.3.6"
   },
   "devDependencies": {
